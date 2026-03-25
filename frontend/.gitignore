@@ -1,0 +1,11 @@
+<<<<<<< HEAD
+__pycache__/
+*.pyc
+.env
+venv/
+=======
+node_modules/
+dist/
+.env
+>>>>>>> 448c99f (frontend ready for deployment)
+.DS_Store
